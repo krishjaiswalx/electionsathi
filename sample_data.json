@@ -1,0 +1,44 @@
+{
+  "elections": [
+    {
+      "title": "Lok Sabha Elections 2024",
+      "type": "General",
+      "status": "Upcoming",
+      "date": "2024-04-19",
+      "states": ["All India"],
+      "phases": 7,
+      "description": "General elections to elect the members of the 18th Lok Sabha."
+    },
+    {
+      "title": "State Assembly Elections - Maharashtra",
+      "type": "State",
+      "status": "Upcoming",
+      "date": "2024-10-21",
+      "states": ["Maharashtra"],
+      "phases": 1,
+      "description": "Legislative Assembly elections for the state of Maharashtra."
+    }
+  ],
+  "locations": [
+    {
+      "pincode": "400001",
+      "state": "Maharashtra",
+      "district": "Mumbai City",
+      "constituency": "Mumbai South",
+      "pollingStations": [
+        { "name": "Town Hall", "address": "Fort, Mumbai" },
+        { "name": "GPO School", "address": "Opposite CST" }
+      ]
+    },
+    {
+      "pincode": "110001",
+      "state": "Delhi",
+      "district": "New Delhi",
+      "constituency": "New Delhi",
+      "pollingStations": [
+        { "name": "Connaught Place School", "address": "Block B, CP" },
+        { "name": "Minto Road Office", "address": "Minto Road" }
+      ]
+    }
+  ]
+}

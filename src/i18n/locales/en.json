@@ -1,0 +1,26 @@
+{
+  "common": {
+    "appName": "Election Sathi",
+    "welcome": "Welcome to Election Sathi",
+    "login": "Login / Sign Up",
+    "logout": "Logout",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish"
+  },
+  "nav": {
+    "home": "Home",
+    "guide": "Election Guide",
+    "timeline": "Timeline",
+    "checklist": "Checklist",
+    "myArea": "My Area",
+    "faq": "FAQ"
+  },
+  "home": {
+    "heroTitle": "Your Friendly Guide to Indian Elections",
+    "heroSubtitle": "Empowering citizens with information, tools, and updates for a stronger democracy.",
+    "getStarted": "Get Started"
+  }
+}

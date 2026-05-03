@@ -1,0 +1,36 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Users collection
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+    
+    // Elections collection (Read only for public, write for admin only)
+    match /elections/{electionId} {
+      allow read: if true;
+      allow write: if false; 
+    }
+    
+    // Locations collection
+    match /locations/{locationId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // FAQ collection
+    match /faqs/{faqId} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}

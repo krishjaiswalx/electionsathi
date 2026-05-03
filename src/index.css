@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-saffron: #FF9933;
+  --color-green: #138808;
+  --color-blue: #000080;
+  --font-sans: Inter, system-ui, sans-serif;
+}
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #1a1a1a;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+}
+
+@layer base {
+  h1 {
+    @apply text-4xl font-bold mb-4;
+  }
+  h2 {
+    @apply text-2xl font-semibold mb-3;
+  }
+  h3 {
+    @apply text-xl font-medium mb-2;
+  }
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-md border border-gray-200 rounded-xl shadow-lg;
+}
+
+.btn-primary {
+  @apply px-6 py-2 bg-saffron text-white font-semibold rounded-lg hover:bg-saffron/90 transition-all duration-300 shadow-md active:scale-95;
+}
+
+.btn-secondary {
+  @apply px-6 py-2 bg-green text-white font-semibold rounded-lg hover:bg-green/90 transition-all duration-300 shadow-md active:scale-95;
+}
+
+.btn-outline {
+  @apply px-6 py-2 border-2 border-saffron text-saffron font-semibold rounded-lg hover:bg-saffron hover:text-white transition-all duration-300 active:scale-95;
+}
